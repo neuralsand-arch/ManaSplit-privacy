@@ -1,42 +1,65 @@
-# Privacy Policy — ManaSplit
+---
+title: ManaSplit — Support & Privacy Policy
+---
 
-**Effective date:** April 2026
-**Developer:** Andrea Caserini (NeuralSand)
-**Contact:** neuralsand@gmail.com
+# ManaSplit
 
-## Summary
+**Life counter for Magic: The Gathering**  
+Developed by Andrea Caserini · NeuralSand
 
-ManaSplit does not collect, store, or transmit any personal data.
+---
 
-## Data Stored Locally
+## Support
 
-- Game settings (life totals, player configuration, theme) are saved locally on your device using Apple's UserDefaults system.
-- Custom background photos you select are saved locally in the app's Documents directory and never leave your device.
+For help, questions, or bug reports, contact us at:
 
-## In-App Purchases
+**[neuralsand@gmail.com](mailto:neuralsand@gmail.com)**
 
-All in-app purchases are processed entirely by Apple via StoreKit 2. ManaSplit does not receive, store, or have access to any payment or billing information.
+You can also report bugs directly from the app:  
+**Settings → Report a Bug** — this opens a pre-filled email with your device info attached.
 
-## Network Requests
+We aim to respond within a few business days.
 
-ManaSplit makes one network request: it fetches a list of supporters (credits) from a public JSON file hosted on GitHub Gist. No user data is transmitted in this request.
+---
 
-## Camera and Photo Library
+## Privacy Policy
 
-Access is optional and only requested when you choose to set a custom background photo. Photos never leave your device.
+*Effective: April 2026*
 
-## Support Email
+**ManaSplit does not collect, store, or transmit any personal data.**
 
-If you contact support via neuralsand@gmail.com, your email is handled according to your email provider's privacy policy. ManaSplit does not store support correspondence.
+### Data Stored Locally
 
-## GDPR (EU Users)
+Game settings, life totals, and player configuration are saved with Apple's UserDefaults on your device only. Custom background photos are stored in the app's private Documents directory and never leave your device.
 
-All data is stored locally on your device. You can delete all app data by uninstalling ManaSplit. No personal data is transmitted to ManaSplit or third parties.
+### In-App Purchases
 
-## Children's Privacy
+All transactions are processed by Apple via StoreKit 2. ManaSplit never receives or stores any payment information.
 
-ManaSplit does not knowingly collect data from children under 13. The app is rated 4+ and contains no age-restricted content.
+### Network Requests
 
-## Changes to This Policy
+The app makes a single network request to fetch a public JSON file hosted on GitHub Gist, which contains the names of supporters who have chosen to be listed in the Credits. No user data is included in this request.
 
-Any changes will be reflected with an updated effective date on this page.
+### Camera and Photo Library
+
+Camera and photo library access is requested only if you choose to set a custom background. Images are stored locally and never uploaded.
+
+### Support Email
+
+If you contact us by email, your message is handled according to your email provider's privacy policy. We do not maintain a support database.
+
+### GDPR
+
+All data remains on your device. Uninstalling the app removes all associated data. No data is shared with third parties.
+
+### Children's Privacy
+
+ManaSplit does not knowingly collect data from children under 13. The app is rated 4+ with no restricted content.
+
+### Changes to This Policy
+
+Any updates will be reflected in the effective date above.
+
+---
+
+*ManaSplit · [neuralsand@gmail.com](mailto:neuralsand@gmail.com)*
